@@ -38,4 +38,4 @@ dlopen=''
 dlpreopen=''
 
 # Directory that this library needs to be installed in:
-libdir='/ldhome/software/toolsbuild/slave2/workspace/Toolchain/release-riscv-0/build-riscv-gcc-riscv64-unknown-elf/riscv64-elf-x86_64/riscv64-unknown-elf/lib/rv64imac_xtheadc/lp64'
+libdir='/opt/thead/toolchain/build/riscv64-unknown-elf/lib/rv64imac_xtheadc/lp64'

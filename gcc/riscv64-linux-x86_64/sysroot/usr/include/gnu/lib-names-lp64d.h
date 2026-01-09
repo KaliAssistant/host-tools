@@ -3,8 +3,8 @@
 # error "Never use <gnu/lib-names-lp64d.h> directly; include <gnu/lib-names.h> instead."
 #endif
 
-#define LD_LINUX_RISCV64V0P7_XTHEAD_LP64D_SO"ld-linux-riscv64v0p7_xthead-lp64d.so.1"
-#define LD_SO                           "ld-linux-riscv64v0p7_xthead-lp64d.so.1"
+#define LD_LINUX_RISCV64_LP64D_SO       "ld-linux-riscv64-lp64d.so.1"
+#define LD_SO                           "ld-linux-riscv64-lp64d.so.1"
 #define LIBANL_SO                       "libanl.so.1"
 #define LIBBROKENLOCALE_SO              "libBrokenLocale.so.1"
 #define LIBCRYPT_SO                     "libcrypt.so.1"

@@ -1,4 +1,4 @@
-#! /bin/bash
+#! /usr/bin/bash
 # Copyright (C) 1999-2021 Free Software Foundation, Inc.
 # This file is part of the GNU C Library.
 # Contributed by Ulrich Drepper <drepper@gnu.org>, 1999.
@@ -17,7 +17,7 @@
 # License along with the GNU C Library; if not, see
 # <https://www.gnu.org/licenses/>.
 
-pcprofileso='/lib64v0p7_xthead/lp64d/libpcprofile.so'
+pcprofileso='/lib64/lp64d/libpcprofile.so'
 pcprofiledump='/usr/bin/pcprofiledump'
 TEXTDOMAIN=libc
 

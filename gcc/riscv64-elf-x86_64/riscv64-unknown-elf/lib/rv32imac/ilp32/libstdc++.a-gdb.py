@@ -19,8 +19,8 @@ import gdb
 import os
 import os.path
 
-pythondir = '/ldhome/software/toolsbuild/slave2/workspace/Toolchain/release-riscv-0/build-riscv-gcc-riscv64-unknown-elf/riscv64-elf-x86_64/share/gcc-10.2.0/python'
-libdir = '/ldhome/software/toolsbuild/slave2/workspace/Toolchain/release-riscv-0/build-riscv-gcc-riscv64-unknown-elf/riscv64-elf-x86_64/riscv64-unknown-elf/lib/rv32imac/ilp32'
+pythondir = '/opt/thead/toolchain/build/share/gcc-10.4.0/python'
+libdir = '/opt/thead/toolchain/build/riscv64-unknown-elf/lib/rv32imac/ilp32'
 
 # This file might be loaded when there is no current objfile.  This
 # can happen if the user loads it manually.  In this case we don't

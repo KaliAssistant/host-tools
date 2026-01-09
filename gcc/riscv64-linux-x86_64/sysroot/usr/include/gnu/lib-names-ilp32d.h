@@ -3,8 +3,8 @@
 # error "Never use <gnu/lib-names-ilp32d.h> directly; include <gnu/lib-names.h> instead."
 #endif
 
-#define LD_LINUX_RISCV32V_XTHEAD_ILP32D_SO"ld-linux-riscv32v_xthead-ilp32d.so.1"
-#define LD_SO                           "ld-linux-riscv32v_xthead-ilp32d.so.1"
+#define LD_LINUX_RISCV32_ILP32D_SO      "ld-linux-riscv32-ilp32d.so.1"
+#define LD_SO                           "ld-linux-riscv32-ilp32d.so.1"
 #define LIBANL_SO                       "libanl.so.1"
 #define LIBBROKENLOCALE_SO              "libBrokenLocale.so.1"
 #define LIBCRYPT_SO                     "libcrypt.so.1"

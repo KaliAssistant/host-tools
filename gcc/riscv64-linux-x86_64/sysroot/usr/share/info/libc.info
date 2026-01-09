@@ -1,7 +1,21 @@
-This is
-/mnt/ssd/jenkins_iotsw/slave/workspace/Toolchain/build-gnu-riscv_2/build-gcc-riscv64-unknown-linux-gnu/build-Xuantie-900-gcc-linux-5.10.4-glibc-x86_64-V2.6.1/build-glibc-linux-rv64imafdc_v0p7_zfh_xtheadc-lp64d/manual/libc.info,
-produced by makeinfo version 4.8 from libc.texinfo.
+This is libc.info, produced by makeinfo version 7.1 from libc.texinfo.
 
+This is ‘The GNU C Library Reference Manual’, for version 2.33.
+
+   Copyright © 1993-2021 Free Software Foundation, Inc.
+
+   Permission is granted to copy, distribute and/or modify this document
+under the terms of the GNU Free Documentation License, Version 1.3 or
+any later version published by the Free Software Foundation; with the
+Invariant Sections being "Free Software Needs Free Documentation" and
+"GNU Lesser General Public License", the Front-Cover texts being "A GNU
+Manual", and with the Back-Cover Texts as in (a) below.  A copy of the
+license is included in the section entitled "GNU Free Documentation
+License".
+
+   (a) The FSF's Back-Cover Text is: "You have the freedom to copy and
+modify this GNU manual.  Buying copies from the FSF supports it in
+developing GNU and promoting software freedom."
 INFO-DIR-SECTION Software libraries
 START-INFO-DIR-ENTRY
 * Libc: (libc).                 C library.
@@ -2086,791 +2100,782 @@ START-INFO-DIR-ENTRY
 * ynl: (libc)Special Functions.
 END-INFO-DIR-ENTRY
 
-   This is `The GNU C Library Reference Manual', for version 2.33.
-
-   Copyright (C) 1993-2021 Free Software Foundation, Inc.
-
-   Permission is granted to copy, distribute and/or modify this document
-under the terms of the GNU Free Documentation License, Version
-1.3 or any later version published by the Free Software Foundation;
-with the Invariant Sections being "Free Software Needs Free
-Documentation" and "GNU Lesser General Public License", the Front-Cover
-texts being "A GNU Manual", and with the Back-Cover Texts as in (a)
-below.  A copy of the license is included in the section entitled "GNU
-Free Documentation License".
-
-   (a) The FSF's Back-Cover Text is: "You have the freedom to copy and
-modify this GNU manual.  Buying copies from the FSF supports it in
-developing GNU and promoting software freedom."
-
 
 Indirect:
-libc.info-1: 79999
-libc.info-2: 379345
-libc.info-3: 678967
-libc.info-4: 977723
-libc.info-5: 1277321
-libc.info-6: 1574569
-libc.info-7: 1871119
-libc.info-8: 2161798
-libc.info-9: 2460719
-libc.info-10: 2759544
-libc.info-11: 2856885
-libc.info-12: 3151493
-libc.info-13: 3404776
-libc.info-14: 3704606
+libc.info-1: 79781
+libc.info-2: 383927
+libc.info-3: 680622
+libc.info-4: 984441
+libc.info-5: 1283376
+libc.info-6: 1582011
+libc.info-7: 1879924
+libc.info-8: 2180358
+libc.info-9: 2511033
+libc.info-10: 2781038
+libc.info-11: 3080639
+libc.info-12: 3382300
+libc.info-13: 3681564
+libc.info-14: 4228138
+libc.info-15: 4308781
+libc.info-16: 4668781
+libc.info-17: 4939595
 
 Tag Table:
 (Indirect)
-Node: Top79999
-Node: Introduction143515
-Node: Getting Started144866
-Node: Standards and Portability146330
-Node: ISO C147785
-Node: POSIX149313
-Node: POSIX Safety Concepts151406
-Node: Unsafe Features157113
-Node: Conditionally Safe Features161658
-Node: Other Safety Remarks173006
-Node: Berkeley Unix181736
-Node: SVID182509
-Node: XPG183518
-Node: Using the Library184468
-Node: Header Files185196
-Node: Macro Definitions189157
-Node: Reserved Names191506
-Node: Feature Test Macros196229
-Node: Roadmap to the Manual207922
-Node: Error Reporting215250
-Node: Checking for Errors216169
-Node: Error Codes220403
-Node: Error Messages243970
-Node: Memory260829
-Node: Memory Concepts261757
-Node: Memory Allocation267439
-Node: Memory Allocation and C268496
-Node: The GNU Allocator272066
-Node: Unconstrained Allocation274567
-Node: Basic Allocation275900
-Node: Malloc Examples277725
-Node: Freeing after Malloc279681
-Node: Changing Block Size281720
-Node: Allocating Cleared Space285386
-Node: Aligned Memory Blocks286518
-Node: Malloc Tunable Parameters290524
-Node: Heap Consistency Checking295795
-Node: Hooks for Malloc300986
-Node: Statistics of Malloc306618
-Node: Summary of Malloc308771
-Node: Allocation Debugging311598
-Node: Tracing malloc312718
-Node: Using the Memory Debugger314941
-Node: Tips for the Memory Debugger316837
-Node: Interpreting the traces318153
-Node: Replacing malloc321691
-Ref: Replacing malloc-Footnote-1323809
-Node: Obstacks323971
-Node: Creating Obstacks325590
-Node: Preparing for Obstacks327505
-Node: Allocation in an Obstack330366
-Node: Freeing Obstack Objects333138
-Node: Obstack Functions334604
-Node: Growing Objects336847
-Node: Extra Fast Growing342039
-Node: Status of an Obstack346215
-Node: Obstacks Data Alignment347948
-Node: Obstack Chunks349923
-Node: Summary of Obstacks352381
-Node: Variable Size Automatic355811
-Node: Alloca Example357435
-Node: Advantages of Alloca358569
-Node: Disadvantages of Alloca360470
-Node: GNU C Variable-Size Arrays361226
-Node: Resizing the Data Segment362395
-Node: Memory Protection364696
-Node: Locking Pages378611
-Node: Why Lock Pages379345
-Node: Locked Memory Details380986
-Node: Page Lock Functions383255
-Node: Character Handling390403
-Node: Classification of Characters391861
-Node: Case Conversion396898
-Node: Classification of Wide Characters399235
-Node: Using Wide Char Classes408298
-Node: Wide Character Case Conversion410614
-Node: String and Array Utilities413686
-Node: Representation of Strings416057
-Node: String/Array Conventions421890
-Node: String Length424744
-Node: Copying Strings and Arrays428912
-Node: Concatenating Strings442620
-Node: Truncating Strings448969
-Node: String/Array Comparison459578
-Node: Collation Functions472610
-Node: Search Functions483275
-Node: Finding Tokens in a String497257
-Node: Erasing Sensitive Data509170
-Node: Shuffling Bytes513439
-Node: Obfuscating Data514738
-Node: Encode Binary Data516235
-Node: Argz and Envz Vectors521051
-Node: Argz Functions521648
-Node: Envz Functions529357
-Node: Character Set Handling533168
-Node: Extended Char Intro534321
-Node: Charset Function Overview547439
-Node: Restartable multibyte conversion548407
-Node: Selecting the Conversion550522
-Node: Keeping the state552899
-Node: Converting a Character556217
-Node: Converting Strings574141
-Node: Multibyte Conversion Example585300
-Node: Non-reentrant Conversion588251
-Node: Non-reentrant Character Conversion589940
-Node: Non-reentrant String Conversion595084
-Node: Shift State598760
-Node: Generic Charset Conversion601422
-Node: Generic Conversion Interface604615
-Node: iconv Examples614958
-Node: Other iconv Implementations620256
-Node: glibc iconv Implementation625659
-Node: Locales665205
-Node: Effects of Locale666947
-Node: Choosing Locale668916
-Node: Locale Categories670376
-Node: Setting the Locale672992
-Node: Standard Locales677679
-Node: Locale Names678967
-Node: Locale Information681674
-Node: The Lame Way to Locale Data683391
-Node: General Numeric685389
-Node: Currency Symbol688385
-Node: Sign of Money Amount692589
-Node: The Elegant and Fast Way694733
-Node: Formatting Numbers707997
-Node: Yes-or-No Questions717536
-Node: Message Translation719727
-Node: Message catalogs a la X/Open721770
-Node: The catgets Functions723072
-Node: The message catalog files732419
-Node: The gencat program739158
-Node: Common Usage742306
-Node: The Uniforum approach749467
-Node: Message catalogs with gettext750966
-Node: Translation with gettext752010
-Node: Locating gettext catalog758765
-Node: Advanced gettext functions765858
-Ref: Advanced gettext functions-Footnote-1777003
-Node: Charset conversion in gettext777095
-Node: GUI program problems779700
-Node: Using gettextized software785222
-Node: Helper programs for gettext793543
-Node: Searching and Sorting795321
-Node: Comparison Functions796237
-Node: Array Search Function797454
-Node: Array Sort Function801081
-Node: Search/Sort Example803404
-Node: Hash Search Function806843
-Node: Tree Search Function815278
-Node: Pattern Matching825147
-Node: Wildcard Matching825952
-Node: Globbing829843
-Node: Calling Glob830714
-Node: Flags for Globbing844162
-Node: More Flags for Globbing847797
-Node: Regular Expressions854169
-Node: POSIX Regexp Compilation855163
-Node: Flags for POSIX Regexps859452
-Node: Matching POSIX Regexps860367
-Node: Regexp Subexpressions862730
-Node: Subexpression Complications864795
-Node: Regexp Cleanup867171
-Node: Word Expansion869774
-Node: Expansion Stages871136
-Node: Calling Wordexp872640
-Node: Flags for Wordexp877050
-Node: Wordexp Example879014
-Node: Tilde Expansion880816
-Node: Variable Substitution881899
-Node: I/O Overview886036
-Node: I/O Concepts887553
-Node: Streams and File Descriptors888709
-Node: File Position891809
-Node: File Names893954
-Node: Directories894849
-Node: File Name Resolution896597
-Node: File Name Errors899531
-Node: File Name Portability901084
-Node: I/O on Streams903049
-Node: Streams905162
-Node: Standard Streams906513
-Node: Opening Streams908315
-Node: Closing Streams920304
-Node: Streams and Threads923083
-Node: Streams and I18N932504
-Node: Simple Output938778
-Node: Character Input946231
-Node: Line Input952970
-Node: Unreading960589
-Node: Unreading Idea961407
-Node: How Unread962225
-Node: Block Input/Output965223
-Node: Formatted Output968480
-Node: Formatted Output Basics970116
-Node: Output Conversion Syntax972616
-Node: Table of Output Conversions977723
-Node: Integer Conversions980741
-Node: Floating-Point Conversions986297
-Node: Other Output Conversions992142
-Node: Formatted Output Functions995970
-Node: Dynamic Output1002875
-Node: Variable Arguments Output1005011
-Node: Parsing a Template String1012048
-Node: Example of Parsing1015990
-Node: Customizing Printf1018110
-Node: Registering New Conversions1020134
-Node: Conversion Specifier Options1022748
-Node: Defining the Output Handler1026601
-Node: Printf Extension Example1029059
-Node: Predefined Printf Handlers1031422
-Node: Formatted Input1034561
-Node: Formatted Input Basics1035649
-Node: Input Conversion Syntax1038357
-Node: Table of Input Conversions1041733
-Node: Numeric Input Conversions1045917
-Node: String Input Conversions1050385
-Node: Dynamic String Input1055722
-Node: Other Input Conversions1056901
-Node: Formatted Input Functions1058559
-Node: Variable Arguments Input1062160
-Node: EOF and Errors1065260
-Node: Error Recovery1068561
-Node: Binary Streams1070551
-Node: File Positioning1073086
-Node: Portable Positioning1080923
-Node: Stream Buffering1087076
-Node: Buffering Concepts1088684
-Node: Flushing Buffers1090066
-Node: Controlling Buffering1093658
-Node: Other Kinds of Streams1100045
-Node: String Streams1101229
-Node: Custom Streams1105674
-Node: Streams and Cookies1106347
-Node: Hook Functions1109548
-Node: Formatted Messages1111860
-Node: Printing Formatted Messages1112534
-Node: Adding Severity Classes1119083
-Node: Example1120814
-Node: Low-Level I/O1124022
-Node: Opening and Closing Files1127373
-Node: I/O Primitives1135848
-Node: File Position Primitive1151154
-Node: Descriptors and Streams1158644
-Node: Stream/Descriptor Precautions1161642
-Node: Linked Channels1162855
-Node: Independent Channels1164127
-Node: Cleaning Streams1166041
-Node: Scatter-Gather1167878
-Node: Copying File Data1178775
-Node: Memory-mapped I/O1182492
-Node: Waiting for I/O1199685
-Node: Synchronizing I/O1208369
-Node: Asynchronous I/O1212040
-Node: Asynchronous Reads/Writes1220120
-Node: Status of AIO Operations1233310
-Node: Synchronizing AIO Operations1237242
-Node: Cancel AIO Operations1244067
-Node: Configuration of AIO1247793
-Node: Control Operations1250076
-Node: Duplicating Descriptors1253383
-Node: Descriptor Flags1257825
-Node: File Status Flags1261238
-Node: Access Modes1262702
-Node: Open-time Flags1265415
-Node: Operating Modes1271919
-Node: Getting File Status Flags1274704
-Node: File Locks1277321
-Node: Open File Description Locks1286657
-Node: Open File Description Locks Example1294410
-Node: Interrupt Input1297056
-Node: IOCTLs1299522
-Ref: IOCTLs-Footnote-11301597
-Node: File System Interface1301694
-Node: Working Directory1303226
-Node: Accessing Directories1308815
-Node: Directory Entries1310548
-Node: Opening a Directory1314312
-Node: Reading/Closing Directory1318811
-Node: Simple Directory Lister1325964
-Node: Random Access Directory1326956
-Node: Scanning Directory Content1328831
-Node: Simple Directory Lister Mark II1334083
-Node: Low-level Directory Access1335225
-Node: Working with Directory Trees1336826
-Node: Hard Links1349561
-Node: Symbolic Links1353791
-Node: Deleting Files1361678
-Node: Renaming Files1364907
-Node: Creating Directories1368622
-Node: File Attributes1370471
-Node: Attribute Meanings1372070
-Node: Reading Attributes1381279
-Node: Testing File Type1385888
-Node: File Owner1390941
-Node: Permission Bits1394784
-Node: Access Permission1400160
-Node: Setting Permissions1401313
-Node: Testing File Access1406902
-Node: File Times1410665
-Node: File Size1417444
-Node: Storage Allocation1424257
-Node: Making Special Files1428269
-Node: Temporary Files1430051
-Node: Pipes and FIFOs1440156
-Node: Creating a Pipe1441742
-Node: Pipe to a Subprocess1445103
-Node: FIFO Special Files1448365
-Node: Pipe Atomicity1450034
-Node: Sockets1450924
-Node: Socket Concepts1452969
-Node: Communication Styles1457216
-Node: Socket Addresses1459080
-Node: Address Formats1461130
-Node: Setting Address1464343
-Node: Reading Address1466164
-Node: Interface Naming1468033
-Node: Local Namespace1470884
-Node: Local Namespace Concepts1471551
-Node: Local Namespace Details1473079
-Node: Local Socket Example1475135
-Node: Internet Namespace1476613
-Node: Internet Address Formats1478847
-Node: Host Addresses1481913
-Node: Abstract Host Addresses1483073
-Node: Host Address Data Type1487595
-Node: Host Address Functions1490742
-Node: Host Names1495970
-Node: Ports1506986
-Node: Services Database1509033
-Node: Byte Order1512707
-Node: Protocols Database1515386
-Node: Inet Example1519790
-Node: Misc Namespaces1521791
-Node: Open/Close Sockets1522544
-Node: Creating a Socket1523049
-Node: Closing a Socket1524833
-Node: Socket Pairs1526458
-Node: Connections1528568
-Node: Connecting1529669
-Node: Listening1532594
-Node: Accepting Connections1534760
-Node: Who is Connected1537992
-Node: Transferring Data1539193
-Node: Sending Data1540309
-Node: Receiving Data1542950
-Node: Socket Data Options1544803
-Node: Byte Stream Example1545684
-Node: Server Example1547707
-Node: Out-of-Band Data1551695
-Node: Datagrams1557562
-Node: Sending Datagrams1558600
-Node: Receiving Datagrams1560635
-Node: Datagram Example1562805
-Node: Example Receiver1564803
-Node: Inetd1567341
-Node: Inetd Servers1568159
-Node: Configuring Inetd1569414
-Node: Socket Options1572098
-Node: Socket Option Functions1572815
-Node: Socket-Level Options1574569
-Node: Networks Database1578216
-Node: Low-Level Terminal Interface1581938
-Node: Is It a Terminal1583479
-Node: I/O Queues1585933
-Node: Canonical or Not1587897
-Node: Terminal Modes1589750
-Node: Mode Data Types1591326
-Node: Mode Functions1593172
-Node: Setting Modes1597293
-Node: Input Modes1599298
-Node: Output Modes1604604
-Node: Control Modes1606332
-Node: Local Modes1610454
-Node: Line Speed1616862
-Node: Special Characters1621493
-Node: Editing Characters1623418
-Node: Signal Characters1627796
-Node: Start/Stop Characters1630686
-Node: Other Special1632576
-Node: Noncanonical Input1634597
-Node: BSD Terminal Modes1639517
-Node: Line Control1641182
-Node: Noncanon Example1646331
-Node: getpass1648502
-Node: Pseudo-Terminals1650821
-Node: Allocation1651731
-Node: Pseudo-Terminal Pairs1656636
-Node: Syslog1659469
-Node: Overview of Syslog1660421
-Node: Submitting Syslog Messages1664619
-Node: openlog1665444
-Node: syslog; vsyslog1670537
-Node: closelog1675072
-Node: setlogmask1676329
-Node: Syslog Example1678288
-Node: Mathematics1678942
-Node: Mathematical Constants1681607
-Node: Trig Functions1683927
-Node: Inverse Trig Functions1689124
-Node: Exponents and Logarithms1694273
-Node: Hyperbolic Functions1706824
-Node: Special Functions1713188
-Node: Errors in Math Functions1720366
-Node: Pseudo-Random Numbers1833693
-Node: ISO Random1836009
-Node: BSD Random1838249
-Node: SVID Random1843675
-Node: FP Function Optimizations1859010
-Node: Arithmetic1860785
-Node: Integers1862145
-Node: Integer Division1865322
-Node: Floating Point Numbers1869371
-Node: Floating Point Classes1871119
-Node: Floating Point Errors1877066
-Node: FP Exceptions1877573
-Node: Infinity and NaN1881649
-Node: Status bit operations1885485
-Node: Math Error Reporting1890982
-Node: Rounding1894215
-Node: Control Functions1897857
-Node: Arithmetic Functions1904274
-Node: Absolute Value1905149
-Node: Normalization Functions1907673
-Node: Rounding Functions1912069
-Node: Remainder Functions1921975
-Node: FP Bit Twiddling1924747
-Node: FP Comparison Functions1934536
-Node: Misc FP Arithmetic1940370
-Node: Complex Numbers1947846
-Node: Operations on Complex1949774
-Node: Parsing of Numbers1953122
-Node: Parsing of Integers1953815
-Node: Parsing of Floats1966221
-Node: Printing of Floats1972763
-Node: System V Number Conversion1975330
-Node: Date and Time1981901
-Node: Time Basics1982702
-Node: Time Types1985695
-Node: Calculating Elapsed Time1989346
-Node: Processor And CPU Time1991856
-Node: CPU Time1993763
-Node: Processor Time1995403
-Node: Calendar Time1998068
-Node: Getting the Time1999075
-Node: Setting and Adjusting the Time2005205
-Node: Broken-down Time2019699
-Node: Formatting Calendar Time2028588
-Node: Parsing Date and Time2047765
-Node: Low-Level Time String Parsing2048620
-Node: General Time String Parsing2062700
-Node: TZ Variable2070115
-Node: Time Zone Functions2077525
-Node: Time Functions Example2080507
-Node: Setting an Alarm2081592
-Node: Sleeping2087641
-Node: Resource Usage And Limitation2092447
-Node: Resource Usage2093127
-Node: Limits on Resources2096449
-Node: Priority2106240
-Node: Absolute Priority2108680
-Node: Realtime Scheduling2113800
-Node: Basic Scheduling Functions2117258
-Node: Traditional Scheduling2126154
-Node: Traditional Scheduling Intro2126738
-Node: Traditional Scheduling Functions2131015
-Node: CPU Affinity2135204
-Node: Memory Resources2142629
-Node: Memory Subsystem2143487
-Node: Query Memory Parameters2145882
-Node: Processor Resources2149880
-Node: Non-Local Exits2152302
-Node: Non-Local Intro2153015
-Node: Non-Local Details2156729
-Node: Non-Local Exits and Signals2160039
-Node: System V contexts2161798
-Node: Signal Handling2175606
-Node: Concepts of Signals2177643
-Node: Kinds of Signals2178214
-Node: Signal Generation2179620
-Node: Delivery of Signal2181898
-Node: Standard Signals2184763
-Node: Program Error Signals2186364
-Node: Termination Signals2193854
-Node: Alarm Signals2197713
-Node: Asynchronous I/O Signals2198968
-Node: Job Control Signals2200169
-Node: Operation Error Signals2204801
-Node: Miscellaneous Signals2206757
-Node: Signal Messages2208468
-Node: Signal Actions2211454
-Node: Basic Signal Handling2212408
-Node: Advanced Signal Handling2218755
-Node: Signal and Sigaction2221831
-Node: Sigaction Function Example2223591
-Node: Flags for Sigaction2225888
-Node: Initial Signal Actions2228280
-Node: Defining Handlers2229662
-Node: Handler Returns2231854
-Node: Termination in Handler2233881
-Node: Longjmp in Handler2235315
-Node: Signals in Handler2237411
-Node: Merged Signals2239542
-Node: Nonreentrancy2245211
-Node: Atomic Data Access2250628
-Node: Non-atomic Example2251685
-Node: Atomic Types2253471
-Node: Atomic Usage2254460
-Node: Interrupted Primitives2255945
-Node: Generating Signals2259091
-Node: Signaling Yourself2259691
-Node: Signaling Another Process2261833
-Node: Permission for kill2266230
-Node: Kill Example2268037
-Node: Blocking Signals2270346
-Node: Why Block2272125
-Node: Signal Sets2273672
-Node: Process Signal Mask2277154
-Node: Testing for Delivery2280637
-Node: Blocking for Handler2281881
-Node: Checking for Pending Signals2284296
-Node: Remembering a Signal2286413
-Node: Waiting for a Signal2289958
-Node: Using Pause2290510
-Node: Pause Problems2292292
-Node: Sigsuspend2294017
-Node: Signal Stack2296861
-Node: BSD Signal Handling2302410
-Node: Program Basics2305706
-Node: Program Arguments2307775
-Node: Argument Syntax2309781
-Node: Parsing Program Arguments2312462
-Node: Getopt2313577
-Node: Using Getopt2314222
-Node: Example of Getopt2318528
-Node: Getopt Long Options2321373
-Node: Getopt Long Option Example2326915
-Node: Argp2329939
-Node: Argp Global Variables2333464
-Node: Argp Parsers2335511
-Node: Argp Option Vectors2338894
-Node: Argp Option Flags2342121
-Node: Argp Parser Functions2344181
-Node: Argp Special Keys2346885
-Node: Argp Parsing State2352186
-Node: Argp Helper Functions2355765
-Node: Argp Children2359409
-Node: Argp Flags2361503
-Node: Argp Help Filtering2363792
-Node: Argp Help Filter Keys2365039
-Node: Argp Help2365967
-Node: Argp Help Flags2367316
-Node: Argp Examples2369679
-Node: Argp Example 12370162
-Node: Argp Example 22370935
-Node: Argp Example 32373818
-Node: Argp Example 42380703
-Node: Argp User Customization2388266
-Node: Suboptions2390007
-Node: Suboptions Example2392056
-Node: Environment Variables2394203
-Node: Environment Access2396079
-Node: Standard Environment2402491
-Node: Auxiliary Vector2406675
-Node: System Calls2408161
-Node: Program Termination2411739
-Node: Normal Termination2412955
-Node: Exit Status2414488
-Node: Cleanups on Exit2417862
-Node: Aborting a Program2419903
-Node: Termination Internals2420677
-Node: Processes2423046
-Node: Running a Command2425086
-Node: Process Creation Concepts2427238
-Node: Process Identification2429151
-Node: Creating a Process2432093
-Node: Executing a File2435930
-Node: Process Completion2444262
-Node: Process Completion Status2450805
-Node: BSD Wait Functions2453073
-Node: Process Creation Example2453945
-Node: Inter-Process Communication2456193
-Node: Semaphores2456511
-Node: Job Control2459162
-Node: Concepts of Job Control2460719
-Node: Controlling Terminal2464077
-Node: Access to the Terminal2464992
-Node: Orphaned Process Groups2466602
-Node: Implementing a Shell2467600
-Node: Data Structures2468490
-Node: Initializing the Shell2471124
-Node: Launching Jobs2474816
-Node: Foreground and Background2482235
-Node: Stopped and Terminated Jobs2485335
-Node: Continuing Stopped Jobs2490451
-Node: Missing Pieces2492074
-Node: Functions for Job Control2493709
-Node: Identifying the Terminal2494196
-Node: Process Group Functions2495888
-Node: Terminal Access Functions2500417
-Node: Name Service Switch2504173
-Node: NSS Basics2505471
-Node: NSS Configuration File2507202
-Node: Services in the NSS configuration2508748
-Node: Actions in the NSS configuration2510254
-Node: Notes on NSS Configuration File2515148
-Node: NSS Module Internals2516914
-Node: NSS Module Names2517617
-Ref: NSS Module Names-Footnote-12519673
-Ref: NSS Module Names-Footnote-22519827
-Node: NSS Modules Interface2520005
-Node: Extending NSS2525917
-Node: Adding another Service to NSS2526855
-Node: NSS Module Function Internals2529097
-Node: Users and Groups2534073
-Node: User and Group IDs2536687
-Node: Process Persona2537603
-Node: Why Change Persona2539295
-Node: How Change Persona2541186
-Node: Reading Persona2543080
-Node: Setting User ID2545805
-Node: Setting Groups2548986
-Node: Enable/Disable Setuid2555362
-Node: Setuid Program Example2557404
-Node: Tips for Setuid2560800
-Node: Who Logged In2563325
-Node: User Accounting Database2566078
-Node: Manipulating the Database2567271
-Node: XPG Functions2581101
-Node: Logging In and Out2586711
-Node: User Database2589380
-Node: User Data Structure2590630
-Node: Lookup User2592094
-Node: Scanning All Users2595281
-Node: Writing a User Entry2599146
-Node: Group Database2600284
-Node: Group Data Structure2600869
-Node: Lookup Group2601648
-Node: Scanning All Groups2604763
-Node: Database Example2608712
-Node: Netgroup Database2610889
-Node: Netgroup Data2611312
-Node: Lookup Netgroup2612854
-Node: Netgroup Membership2616952
-Node: System Management2618452
-Node: Host Identification2619308
-Node: Platform Type2626470
-Node: Filesystem Handling2629891
-Node: Mount Information2631372
-Node: fstab2633565
-Node: mtab2640142
-Node: Other Mount Information2650246
-Node: Mount-Unmount-Remount2650775
-Node: System Configuration2660318
-Node: General Limits2661892
-Node: System Options2665546
-Node: Version Supported2668991
-Node: Sysconf2670598
-Node: Sysconf Definition2671241
-Node: Constants for Sysconf2672045
-Node: Examples of Sysconf2687206
-Node: Minimums2688210
-Node: Limits for Files2690928
-Node: Options for Files2694275
-Node: File Minimums2696578
-Node: Pathconf2698805
-Node: Utility Limits2702462
-Node: Utility Minimums2704409
-Node: String Parameters2706173
-Node: Cryptographic Functions2710160
-Node: Passphrase Storage2711220
-Node: Unpredictable Bytes2720871
-Node: Debugging Support2726459
-Node: Backtraces2727098
-Node: Threads2732234
-Node: ISO C Threads2732635
-Node: ISO C Threads Return Values2733493
-Node: ISO C Thread Management2734215
-Node: Call Once2738943
-Node: ISO C Mutexes2739888
-Node: ISO C Condition Variables2745013
-Node: ISO C Thread-local Storage2748598
-Node: POSIX Threads2752132
-Node: Thread-specific Data2752523
-Node: Non-POSIX Extensions2754312
-Node: Default Thread Attributes2755055
-Node: Initial Thread Signal Mask2756366
-Node: Waiting with Explicit Clocks2759544
-Node: Single-Threaded2763257
-Node: Internal Probes2767836
-Node: Memory Allocation Probes2768692
-Node: Mathematical Function Probes2779894
-Node: Non-local Goto Probes2784037
-Node: Tunables2785786
-Node: Tunable names2789774
-Node: Memory Allocation Tunables2790749
-Node: Dynamic Linking Tunables2798489
-Node: Elision Tunables2800705
-Node: POSIX Thread Tunables2803499
-Node: Hardware Capability Tunables2804488
-Node: Memory Related Tunables2809361
-Node: Language Features2810668
-Node: Consistency Checking2811608
-Node: Variadic Functions2816403
-Node: Why Variadic2817480
-Node: How Variadic2819453
-Node: Variadic Prototypes2820685
-Node: Receiving Arguments2821839
-Node: How Many Arguments2824523
-Node: Calling Variadics2826198
-Node: Argument Macros2828311
-Node: Variadic Example2831761
-Node: Null Pointer Constant2832888
-Node: Important Data Types2833977
-Node: Data Type Measurements2835832
-Node: Width of Type2836694
-Node: Range of Type2838796
-Node: Floating Type Macros2842359
-Node: Floating Point Concepts2843626
-Node: Floating Point Parameters2847371
-Node: IEEE Floating Point2854328
-Node: Structure Measurement2856094
-Node: Library Summary2856885
-Node: Installation3104894
-Node: Configuring and compiling3105756
-Node: Running make install3123814
-Node: Tools for Compilation3128774
-Node: Linux3134574
-Node: Reporting Bugs3137139
-Node: Maintenance3139492
-Node: Source Layout3139963
-Node: Adding Platform-specific3144044
-Node: Symbol handling3147082
-Node: 64-bit time symbol handling3147407
-Node: Porting3151493
-Node: Hierarchy Conventions3159227
-Node: Porting to Unix3163961
-Node: Platform3165985
-Node: PowerPC3166431
-Node: RISC-V3171243
-Node: X863172223
-Node: Contributors3181385
-Node: Free Manuals3197483
-Node: Copying3202423
-Node: Documentation License3230595
-Node: Concept Index3255755
-Node: Type Index3380748
-Node: Function Index3404776
-Node: Variable Index3571136
-Node: File Index3704606
+Node: Top79781
+Node: Introduction143679
+Node: Getting Started145032
+Node: Standards and Portability146509
+Node: ISO C147964
+Node: POSIX149503
+Node: POSIX Safety Concepts151612
+Node: Unsafe Features157385
+Node: Conditionally Safe Features162044
+Node: Other Safety Remarks173552
+Node: Berkeley Unix182453
+Node: SVID183238
+Node: XPG184261
+Node: Using the Library185210
+Node: Header Files185938
+Node: Macro Definitions189923
+Node: Reserved Names192296
+Node: Feature Test Macros197220
+Node: Roadmap to the Manual209157
+Node: Error Reporting216583
+Node: Checking for Errors217504
+Node: Error Codes221857
+Node: Error Messages245726
+Node: Memory263068
+Node: Memory Concepts264004
+Node: Memory Allocation269732
+Node: Memory Allocation and C270805
+Node: The GNU Allocator274409
+Node: Unconstrained Allocation276970
+Node: Basic Allocation278347
+Node: Malloc Examples280199
+Node: Freeing after Malloc282211
+Node: Changing Block Size284305
+Node: Allocating Cleared Space288081
+Node: Aligned Memory Blocks289252
+Node: Malloc Tunable Parameters293400
+Node: Heap Consistency Checking298777
+Node: Hooks for Malloc383927
+Node: Statistics of Malloc389706
+Node: Summary of Malloc391948
+Node: Allocation Debugging394904
+Node: Tracing malloc396028
+Node: Using the Memory Debugger398321
+Node: Tips for the Memory Debugger400265
+Node: Interpreting the traces401586
+Node: Replacing malloc405160
+Ref: Replacing malloc-Footnote-1407375
+Node: Obstacks407549
+Node: Creating Obstacks409172
+Node: Preparing for Obstacks411114
+Node: Allocation in an Obstack414043
+Node: Freeing Obstack Objects416874
+Node: Obstack Functions418349
+Node: Growing Objects420600
+Node: Extra Fast Growing425867
+Node: Status of an Obstack430083
+Node: Obstacks Data Alignment431827
+Node: Obstack Chunks433819
+Node: Summary of Obstacks436302
+Node: Variable Size Automatic439808
+Node: Alloca Example441479
+Node: Advantages of Alloca442637
+Node: Disadvantages of Alloca444616
+Node: GNU C Variable-Size Arrays445396
+Node: Resizing the Data Segment446597
+Node: Memory Protection448935
+Node: Locking Pages463202
+Node: Why Lock Pages463940
+Node: Locked Memory Details465581
+Node: Page Lock Functions467853
+Node: Character Handling475292
+Node: Classification of Characters476764
+Node: Case Conversion481950
+Node: Classification of Wide Characters484337
+Node: Using Wide Char Classes493670
+Node: Wide Character Case Conversion496022
+Node: String and Array Utilities499188
+Node: Representation of Strings501567
+Node: String/Array Conventions507533
+Node: String Length510506
+Node: Copying Strings and Arrays514750
+Node: Concatenating Strings528729
+Node: Truncating Strings535169
+Node: String/Array Comparison545995
+Node: Collation Functions559271
+Node: Search Functions570143
+Node: Finding Tokens in a String584359
+Node: Erasing Sensitive Data596484
+Node: Shuffling Bytes680622
+Node: Obfuscating Data681945
+Node: Encode Binary Data683460
+Node: Argz and Envz Vectors688570
+Node: Argz Functions689183
+Node: Envz Functions697107
+Node: Character Set Handling701065
+Node: Extended Char Intro702218
+Node: Charset Function Overview715520
+Node: Restartable multibyte conversion716488
+Node: Selecting the Conversion718614
+Node: Keeping the state721039
+Node: Converting a Character724408
+Node: Converting Strings742609
+Node: Multibyte Conversion Example753915
+Node: Non-reentrant Conversion756890
+Node: Non-reentrant Character Conversion758579
+Node: Non-reentrant String Conversion763868
+Node: Shift State767562
+Node: Generic Charset Conversion770292
+Node: Generic Conversion Interface773543
+Node: iconv Examples784098
+Node: Other iconv Implementations789464
+Node: glibc iconv Implementation794906
+Node: Locales835098
+Node: Effects of Locale836849
+Node: Choosing Locale838842
+Node: Locale Categories840342
+Node: Setting the Locale843032
+Node: Standard Locales847808
+Node: Locale Names849112
+Node: Locale Information851909
+Node: The Lame Way to Locale Data853663
+Node: General Numeric855717
+Node: Currency Symbol858877
+Node: Sign of Money Amount863269
+Node: The Elegant and Fast Way865523
+Node: Formatting Numbers879693
+Node: Yes-or-No Questions889469
+Node: Message Translation891712
+Node: Message catalogs a la X/Open893771
+Node: The catgets Functions895093
+Node: The message catalog files984441
+Node: The gencat program991310
+Node: Common Usage994531
+Node: The Uniforum approach1001799
+Node: Message catalogs with gettext1003338
+Node: Translation with gettext1004406
+Node: Locating gettext catalog1011344
+Node: Advanced gettext functions1018592
+Ref: Advanced gettext functions-Footnote-11029855
+Node: Charset conversion in gettext1029947
+Node: GUI program problems1032620
+Node: Using gettextized software1038246
+Node: Helper programs for gettext1046842
+Node: Searching and Sorting1048659
+Node: Comparison Functions1049591
+Node: Array Search Function1050820
+Node: Array Sort Function1054499
+Node: Search/Sort Example1056840
+Node: Hash Search Function1060295
+Node: Tree Search Function1068884
+Node: Pattern Matching1078925
+Node: Wildcard Matching1079730
+Node: Globbing1083806
+Node: Calling Glob1084713
+Node: Flags for Globbing1098682
+Node: More Flags for Globbing1102486
+Node: Regular Expressions1109060
+Node: POSIX Regexp Compilation1110078
+Node: Flags for POSIX Regexps1114551
+Node: Matching POSIX Regexps1115506
+Node: Regexp Subexpressions1117937
+Node: Subexpression Complications1120074
+Node: Regexp Cleanup1122523
+Node: Word Expansion1125203
+Node: Expansion Stages1126621
+Node: Calling Wordexp1128199
+Node: Flags for Wordexp1132764
+Node: Wordexp Example1134806
+Node: Tilde Expansion1136632
+Node: Variable Substitution1137759
+Node: I/O Overview1142063
+Node: I/O Concepts1143592
+Node: Streams and File Descriptors1144754
+Node: File Position1147870
+Node: File Names1150037
+Node: Directories1150934
+Node: File Name Resolution1152718
+Node: File Name Errors1155788
+Node: File Name Portability1157377
+Node: I/O on Streams1159347
+Node: Streams1161472
+Node: Standard Streams1162860
+Node: Opening Streams1164714
+Node: Closing Streams1177039
+Node: Streams and Threads1179884
+Node: Streams and I18N1189500
+Node: Simple Output1195945
+Node: Character Input1283376
+Node: Line Input1290334
+Node: Unreading1298174
+Node: Unreading Idea1299006
+Node: How Unread1299863
+Node: Block Input/Output1302959
+Node: Formatted Output1306240
+Node: Formatted Output Basics1307904
+Node: Output Conversion Syntax1310480
+Node: Table of Output Conversions1315723
+Node: Integer Conversions1318885
+Node: Floating-Point Conversions1324815
+Node: Other Output Conversions1330980
+Node: Formatted Output Functions1334982
+Node: Dynamic Output1342002
+Node: Variable Arguments Output1344172
+Node: Parsing a Template String1351398
+Node: Example of Parsing1355530
+Node: Customizing Printf1357666
+Node: Registering New Conversions1359730
+Node: Conversion Specifier Options1362399
+Node: Defining the Output Handler1366454
+Node: Printf Extension Example1368942
+Node: Predefined Printf Handlers1371329
+Node: Formatted Input1374518
+Node: Formatted Input Basics1375626
+Node: Input Conversion Syntax1378384
+Node: Table of Input Conversions1381841
+Node: Numeric Input Conversions1386183
+Node: String Input Conversions1390979
+Node: Dynamic String Input1396546
+Node: Other Input Conversions1397765
+Node: Formatted Input Functions1399504
+Node: Variable Arguments Input1403185
+Node: EOF and Errors1406355
+Node: Error Recovery1409765
+Node: Binary Streams1411777
+Node: File Positioning1414346
+Node: Portable Positioning1422455
+Node: Stream Buffering1428811
+Node: Buffering Concepts1430423
+Node: Flushing Buffers1431822
+Node: Controlling Buffering1435478
+Node: Other Kinds of Streams1442021
+Node: String Streams1443212
+Node: Custom Streams1447722
+Node: Streams and Cookies1448407
+Node: Hook Functions1451671
+Node: Formatted Messages1454023
+Node: Printing Formatted Messages1454717
+Node: Adding Severity Classes1461490
+Node: Example1463265
+Node: Low-Level I/O1466569
+Node: Opening and Closing Files1469932
+Node: I/O Primitives1478689
+Node: File Position Primitive1494472
+Node: Descriptors and Streams1582011
+Node: Stream/Descriptor Precautions1585103
+Node: Linked Channels1586328
+Node: Independent Channels1587628
+Node: Cleaning Streams1589550
+Node: Scatter-Gather1591404
+Node: Copying File Data1602714
+Node: Memory-mapped I/O1606529
+Node: Waiting for I/O1624219
+Node: Synchronizing I/O1633073
+Node: Asynchronous I/O1636834
+Node: Asynchronous Reads/Writes1645202
+Node: Status of AIO Operations1658903
+Node: Synchronizing AIO Operations1662967
+Node: Cancel AIO Operations1669996
+Node: Configuration of AIO1673832
+Node: Control Operations1676162
+Node: Duplicating Descriptors1679589
+Node: Descriptor Flags1684167
+Node: File Status Flags1687670
+Node: Access Modes1689186
+Node: Open-time Flags1691983
+Node: Operating Modes1698710
+Node: Getting File Status Flags1701549
+Node: File Locks1704229
+Node: Open File Description Locks1713897
+Node: Open File Description Locks Example1721906
+Node: Interrupt Input1724563
+Node: IOCTLs1727122
+Ref: IOCTLs-Footnote-11729239
+Node: File System Interface1729336
+Node: Working Directory1730866
+Node: Accessing Directories1736620
+Node: Directory Entries1738385
+Node: Opening a Directory1742268
+Node: Reading/Closing Directory1746915
+Node: Simple Directory Lister1754336
+Node: Random Access Directory1755328
+Node: Scanning Directory Content1757254
+Node: Simple Directory Lister Mark II1762660
+Node: Low-level Directory Access1763810
+Node: Working with Directory Trees1765448
+Node: Hard Links1778575
+Node: Symbolic Links1782918
+Node: Deleting Files1791062
+Node: Renaming Files1794421
+Node: Creating Directories1798242
+Node: File Attributes1879924
+Node: Attribute Meanings1881531
+Node: Reading Attributes1891031
+Node: Testing File Type1895828
+Node: File Owner1900959
+Node: Permission Bits1904902
+Node: Access Permission1910420
+Node: Setting Permissions1911577
+Node: Testing File Access1917308
+Node: File Times1921164
+Node: File Size1928161
+Node: Storage Allocation1935165
+Node: Making Special Files1939265
+Node: Temporary Files1941102
+Node: Pipes and FIFOs1951579
+Node: Creating a Pipe1953185
+Node: Pipe to a Subprocess1956615
+Node: FIFO Special Files1959955
+Node: Pipe Atomicity1961669
+Node: Sockets1962575
+Node: Socket Concepts1964643
+Node: Communication Styles1968965
+Node: Socket Addresses1970854
+Node: Address Formats1972948
+Node: Setting Address1976319
+Node: Reading Address1978203
+Node: Interface Naming1980120
+Node: Local Namespace1983026
+Node: Local Namespace Concepts1983697
+Node: Local Namespace Details1985241
+Node: Local Socket Example1987357
+Node: Internet Namespace1988835
+Node: Internet Address Formats1991097
+Node: Host Addresses1994233
+Node: Abstract Host Addresses1995413
+Node: Host Address Data Type2000003
+Node: Host Address Functions2003241
+Node: Host Names2008547
+Node: Ports2019847
+Node: Services Database2021948
+Node: Byte Order2025691
+Node: Protocols Database2028456
+Node: Inet Example2032931
+Node: Misc Namespaces2034940
+Node: Open/Close Sockets2035717
+Node: Creating a Socket2036222
+Node: Closing a Socket2038066
+Node: Socket Pairs2039757
+Node: Connections2041932
+Node: Connecting2043041
+Node: Listening2046079
+Node: Accepting Connections2048305
+Node: Who is Connected2051613
+Node: Transferring Data2052859
+Node: Sending Data2054035
+Node: Receiving Data2056789
+Node: Socket Data Options2058708
+Node: Byte Stream Example2059612
+Node: Server Example2061639
+Node: Out-of-Band Data2065643
+Node: Datagrams2071574
+Node: Sending Datagrams2072628
+Node: Receiving Datagrams2074713
+Node: Datagram Example2076916
+Node: Example Receiver2078919
+Node: Inetd2081462
+Node: Inetd Servers2082300
+Node: Configuring Inetd2083579
+Node: Socket Options2086371
+Node: Socket Option Functions2087092
+Node: Socket-Level Options2088903
+Node: Networks Database2092711
+Node: Low-Level Terminal Interface2096519
+Node: Is It a Terminal2098060
+Node: I/O Queues2180358
+Node: Canonical or Not2182358
+Node: Terminal Modes2184251
+Node: Mode Data Types2185835
+Node: Mode Functions2187738
+Node: Setting Modes2191959
+Node: Input Modes2194000
+Node: Output Modes2199465
+Node: Control Modes2201245
+Node: Local Modes2205478
+Node: Line Speed2211994
+Node: Special Characters2216718
+Node: Editing Characters2218683
+Node: Signal Characters2223129
+Node: Start/Stop Characters2226079
+Node: Other Special2228039
+Node: Noncanonical Input2230090
+Node: BSD Terminal Modes2235116
+Node: Line Control2236833
+Node: Noncanon Example2242131
+Node: getpass2244314
+Node: Pseudo-Terminals2246694
+Node: Allocation2247628
+Node: Pseudo-Terminal Pairs2252636
+Node: Syslog2255519
+Node: Overview of Syslog2256471
+Node: Submitting Syslog Messages2260699
+Node: openlog2261528
+Node: syslog; vsyslog2266775
+Node: closelog2271510
+Node: setlogmask2272811
+Node: Syslog Example2274818
+Node: Mathematics2275489
+Node: Mathematical Constants2278276
+Node: Trig Functions2280749
+Node: Inverse Trig Functions2286041
+Node: Exponents and Logarithms2291272
+Node: Hyperbolic Functions2304108
+Node: Special Functions2310528
+Node: Errors in Math Functions2317891
+Node: Pseudo-Random Numbers2511033
+Node: ISO Random2513372
+Node: BSD Random2515670
+Node: SVID Random2521197
+Node: FP Function Optimizations2536846
+Node: Arithmetic2538629
+Node: Integers2539997
+Node: Integer Division2543241
+Node: Floating Point Numbers2547500
+Node: Floating Point Classes2549276
+Node: Floating Point Errors2555304
+Node: FP Exceptions2555811
+Node: Infinity and NaN2559911
+Node: Status bit operations2563831
+Node: Math Error Reporting2569422
+Node: Rounding2572730
+Node: Control Functions2576418
+Node: Arithmetic Functions2582935
+Node: Absolute Value2583810
+Node: Normalization Functions2586417
+Node: Rounding Functions2590918
+Node: Remainder Functions2601018
+Node: FP Bit Twiddling2603848
+Node: FP Comparison Functions2613744
+Node: Misc FP Arithmetic2619670
+Node: Complex Numbers2627215
+Node: Operations on Complex2629228
+Node: Parsing of Numbers2632591
+Node: Parsing of Integers2633288
+Node: Parsing of Floats2646214
+Node: Printing of Floats2653016
+Node: System V Number Conversion2655657
+Node: Date and Time2662438
+Node: Time Basics2663237
+Node: Time Types2666254
+Node: Calculating Elapsed Time2670015
+Node: Processor And CPU Time2672570
+Node: CPU Time2674518
+Node: Processor Time2676186
+Node: Calendar Time2678951
+Node: Getting the Time2679958
+Node: Setting and Adjusting the Time2686259
+Node: Broken-down Time2781038
+Node: Formatting Calendar Time2790231
+Node: Parsing Date and Time2810293
+Node: Low-Level Time String Parsing2811160
+Node: General Time String Parsing2825950
+Node: TZ Variable2833496
+Node: Time Zone Functions2841090
+Node: Time Functions Example2844187
+Node: Setting an Alarm2845272
+Node: Sleeping2851551
+Node: Resource Usage And Limitation2856508
+Node: Resource Usage2857189
+Node: Limits on Resources2860638
+Node: Priority2870859
+Node: Absolute Priority2873303
+Node: Realtime Scheduling2878439
+Node: Basic Scheduling Functions2881901
+Node: Traditional Scheduling2891039
+Node: Traditional Scheduling Intro2891623
+Node: Traditional Scheduling Functions2895899
+Node: CPU Affinity2900224
+Node: Memory Resources2907778
+Node: Memory Subsystem2908640
+Node: Query Memory Parameters2911037
+Node: Processor Resources2915087
+Node: Non-Local Exits2917536
+Node: Non-Local Intro2918261
+Node: Non-Local Details2922068
+Node: Non-Local Exits and Signals2925516
+Node: System V contexts2927336
+Node: Signal Handling2941448
+Node: Concepts of Signals2943501
+Node: Kinds of Signals2944072
+Node: Signal Generation2945528
+Node: Delivery of Signal2947826
+Node: Standard Signals2950754
+Node: Program Error Signals2952368
+Node: Termination Signals2959977
+Node: Alarm Signals2963912
+Node: Asynchronous I/O Signals2965165
+Node: Job Control Signals2966393
+Node: Operation Error Signals2971131
+Node: Miscellaneous Signals2973111
+Node: Signal Messages2974845
+Node: Signal Actions2977881
+Node: Basic Signal Handling2978855
+Node: Advanced Signal Handling2985354
+Node: Signal and Sigaction2988517
+Node: Sigaction Function Example2990369
+Node: Flags for Sigaction2992714
+Node: Initial Signal Actions2995189
+Node: Defining Handlers2996597
+Node: Handler Returns2998814
+Node: Termination in Handler3080639
+Node: Longjmp in Handler3082081
+Node: Signals in Handler3084185
+Node: Merged Signals3086344
+Node: Nonreentrancy3092053
+Node: Atomic Data Access3097534
+Node: Non-atomic Example3098595
+Node: Atomic Types3100405
+Node: Atomic Usage3101407
+Node: Interrupted Primitives3102892
+Node: Generating Signals3106139
+Node: Signaling Yourself3106747
+Node: Signaling Another Process3108929
+Node: Permission for kill3113446
+Node: Kill Example3115277
+Node: Blocking Signals3117618
+Node: Why Block3119417
+Node: Signal Sets3120976
+Node: Process Signal Mask3124550
+Node: Testing for Delivery3128146
+Node: Blocking for Handler3129403
+Node: Checking for Pending Signals3131838
+Node: Remembering a Signal3133990
+Node: Waiting for a Signal3137611
+Node: Using Pause3138167
+Node: Pause Problems3140002
+Node: Sigsuspend3141787
+Node: Signal Stack3144704
+Node: BSD Signal Handling3150407
+Node: Program Basics3153757
+Node: Program Arguments3155834
+Node: Argument Syntax3157908
+Node: Parsing Program Arguments3160677
+Node: Getopt3161820
+Node: Using Getopt3162489
+Node: Example of Getopt3166938
+Node: Getopt Long Options3169817
+Node: Getopt Long Option Example3175611
+Node: Argp3178659
+Node: Argp Global Variables3182260
+Node: Argp Parsers3184375
+Node: Argp Option Vectors3187853
+Node: Argp Option Flags3191176
+Node: Argp Parser Functions3193325
+Node: Argp Special Keys3196078
+Node: Argp Parsing State3201546
+Node: Argp Helper Functions3205308
+Node: Argp Children3209024
+Node: Argp Flags3211182
+Node: Argp Help Filtering3213583
+Node: Argp Help Filter Keys3214854
+Node: Argp Help3215816
+Node: Argp Help Flags3217194
+Node: Argp Examples3219687
+Node: Argp Example 13220170
+Node: Argp Example 23220947
+Node: Argp Example 33223890
+Node: Argp Example 43230831
+Node: Argp User Customization3238485
+Node: Suboptions3240293
+Node: Suboptions Example3242379
+Node: Environment Variables3244534
+Node: Environment Access3246430
+Node: Standard Environment3252975
+Node: Auxiliary Vector3257317
+Node: System Calls3258844
+Node: Program Termination3262502
+Node: Normal Termination3263750
+Node: Exit Status3265325
+Node: Cleanups on Exit3268754
+Node: Aborting a Program3270823
+Node: Termination Internals3271620
+Node: Processes3274068
+Node: Running a Command3276124
+Node: Process Creation Concepts3278325
+Node: Process Identification3280299
+Node: Creating a Process3283304
+Node: Executing a File3287268
+Node: Process Completion3295788
+Node: Process Completion Status3382300
+Node: BSD Wait Functions3384605
+Node: Process Creation Example3385507
+Node: Inter-Process Communication3387811
+Node: Semaphores3388129
+Node: Job Control3390765
+Node: Concepts of Job Control3392341
+Node: Controlling Terminal3395772
+Node: Access to the Terminal3396699
+Node: Orphaned Process Groups3398341
+Node: Implementing a Shell3399347
+Node: Data Structures3400237
+Node: Initializing the Shell3402883
+Node: Launching Jobs3406599
+Node: Foreground and Background3414062
+Node: Stopped and Terminated Jobs3417185
+Node: Continuing Stopped Jobs3422333
+Node: Missing Pieces3423976
+Node: Functions for Job Control3425643
+Node: Identifying the Terminal3426130
+Node: Process Group Functions3427862
+Node: Terminal Access Functions3432531
+Node: Name Service Switch3436389
+Node: NSS Basics3437695
+Node: NSS Configuration File3439467
+Node: Services in the NSS configuration3441036
+Node: Actions in the NSS configuration3442578
+Node: Notes on NSS Configuration File3447636
+Node: NSS Module Internals3449454
+Node: NSS Module Names3450157
+Ref: NSS Module Names-Footnote-13452229
+Ref: NSS Module Names-Footnote-23452383
+Node: NSS Modules Interface3452565
+Node: Extending NSS3458748
+Node: Adding another Service to NSS3459686
+Node: NSS Module Function Internals3461952
+Node: Users and Groups3466993
+Node: User and Group IDs3469621
+Node: Process Persona3470566
+Node: Why Change Persona3472294
+Node: How Change Persona3474213
+Node: Reading Persona3476118
+Node: Setting User ID3478908
+Node: Setting Groups3482167
+Node: Enable/Disable Setuid3488710
+Node: Setuid Program Example3490808
+Node: Tips for Setuid3494244
+Node: Who Logged In3496814
+Node: User Accounting Database3499620
+Node: Manipulating the Database3500825
+Node: XPG Functions3515237
+Node: Logging In and Out3521138
+Node: User Database3523921
+Node: User Data Structure3525179
+Node: Lookup User3526690
+Node: Scanning All Users3529930
+Node: Writing a User Entry3533872
+Node: Group Database3535026
+Node: Group Data Structure3535615
+Node: Lookup Group3536417
+Node: Scanning All Groups3539580
+Node: Database Example3543607
+Node: Netgroup Database3545784
+Node: Netgroup Data3546207
+Node: Lookup Netgroup3547751
+Node: Netgroup Membership3551909
+Node: System Management3553437
+Node: Host Identification3554293
+Node: Platform Type3561610
+Node: Filesystem Handling3565140
+Node: Mount Information3566620
+Node: fstab3568904
+Node: mtab3575695
+Node: Other Mount Information3586146
+Node: Mount-Unmount-Remount3586695
+Node: System Configuration3596504
+Node: General Limits3598078
+Node: System Options3681564
+Node: Version Supported3685092
+Node: Sysconf3686737
+Node: Sysconf Definition3687404
+Node: Constants for Sysconf3688234
+Node: Examples of Sysconf3704557
+Node: Minimums3705569
+Node: Limits for Files3708388
+Node: Options for Files3711791
+Node: File Minimums3714133
+Node: Pathconf3716447
+Node: Utility Limits3720330
+Node: Utility Minimums3722329
+Node: String Parameters3724201
+Node: Cryptographic Functions3728314
+Node: Passphrase Storage3729374
+Node: Unpredictable Bytes3739219
+Node: Debugging Support3744948
+Node: Backtraces3745587
+Node: Threads3750802
+Node: ISO C Threads3751203
+Node: ISO C Threads Return Values3752065
+Node: ISO C Thread Management3752812
+Node: Call Once3757663
+Node: ISO C Mutexes3758635
+Node: ISO C Condition Variables3763914
+Node: ISO C Thread-local Storage3767613
+Node: POSIX Threads3771246
+Node: Thread-specific Data3771637
+Node: Non-POSIX Extensions3773434
+Node: Default Thread Attributes3774177
+Node: Initial Thread Signal Mask3775499
+Node: Waiting with Explicit Clocks3778743
+Node: Single-Threaded3782469
+Node: Internal Probes3787117
+Node: Memory Allocation Probes3787977
+Node: Mathematical Function Probes3799426
+Node: Non-local Goto Probes3803623
+Node: Tunables3805486
+Node: Tunable names3809488
+Node: Memory Allocation Tunables3810473
+Node: Dynamic Linking Tunables3818321
+Node: Elision Tunables3820572
+Node: POSIX Thread Tunables3823419
+Node: Hardware Capability Tunables3824433
+Node: Memory Related Tunables3829476
+Node: Language Features3830787
+Node: Consistency Checking3831733
+Node: Variadic Functions3836673
+Node: Why Variadic3837766
+Node: How Variadic3839764
+Node: Variadic Prototypes3841010
+Node: Receiving Arguments3842207
+Node: How Many Arguments3844952
+Node: Calling Variadics3846635
+Node: Argument Macros3848797
+Node: Variadic Example3852327
+Node: Null Pointer Constant3853454
+Node: Important Data Types3854564
+Node: Data Type Measurements3856499
+Node: Width of Type3857369
+Node: Range of Type3859655
+Node: Floating Type Macros3863496
+Node: Floating Point Concepts3864767
+Node: Floating Point Parameters3868622
+Node: IEEE Floating Point3876016
+Node: Structure Measurement3877794
+Node: Library Summary3878602
+Node: Installation4228138
+Node: Configuring and compiling4308781
+Node: Running make install4327443
+Node: Tools for Compilation4332557
+Node: Linux4338548
+Node: Reporting Bugs4341210
+Node: Maintenance4343567
+Node: Source Layout4344038
+Node: Adding Platform-specific4348330
+Node: Symbol handling4351422
+Node: 64-bit time symbol handling4351747
+Node: Porting4355962
+Node: Hierarchy Conventions4363986
+Node: Porting to Unix4368929
+Node: Platform4371033
+Node: PowerPC4371479
+Node: RISC-V4376334
+Node: X864377322
+Node: Contributors4387466
+Node: Free Manuals4404210
+Node: Copying4409149
+Node: Documentation License4437310
+Node: Concept Index4462453
+Node: Type Index4668781
+Node: Function Index4693101
+Node: Variable Index4939595
+Node: File Index5073202
 
 End Tag Table
+
+
+Local Variables:
+coding: utf-8
+End:

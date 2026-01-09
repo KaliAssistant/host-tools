@@ -38,4 +38,4 @@ dlopen=''
 dlpreopen=''
 
 # Directory that this library needs to be installed in:
-libdir='/mnt/ssd/jenkins_iotsw/slave/workspace/Toolchain/build-gnu-riscv_4/build-gcc-riscv64-unknown-linux-musl/Xuantie-900-gcc-linux-5.10.4-musl64-x86_64-V2.6.1/riscv64-unknown-linux-musl/lib/../lib64v_xthead/lp64d'
+libdir='/opt/thead/toolchain/build/riscv64-unknown-linux-musl/lib/../lib64v_xthead/lp64d'
